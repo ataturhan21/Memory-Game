@@ -54,7 +54,7 @@ A successful run prints a line starting with `PASS:` and a last line starting wi
 1. Click a face-down card to reveal it.
 2. Click another face-down card to attempt a match.
 3. Matched pairs stay revealed; unmatched cards turn back over.
-4. Use **New Game** to reset the turn count and deal again.
+4. Use **New Game** to reset the turn count and the pairs and start again.
 
 ## Source guide
 
